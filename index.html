@@ -33,27 +33,37 @@
     <li>A daily puzzle date and result, a trophy name, and whether the how-to-play steps have been seen, when those exist.</li>
     <li>A short local note if a save file could not be read.</li>
   </ul>
-  <p>We never receive that file. This version has no account, so there is nothing to sign in to and nothing stored under your name.</p>
+  <p>We never receive that file or the random id. This version has no account, so there is nothing to sign in to and nothing stored under your name.</p>
 
   <h2>Device backup</h2>
   <p>If backup is turned on in your device settings, your device may include the save file in its own backup, such as the one stored with your Google Account. We have no access to that backup. You can turn it off in your device settings.</p>
 
+  <h2>What is sent to Firebase</h2>
+  <p>Flow Connect uses Google Analytics for Firebase and Firebase Crashlytics, which are Google services. They help us fix crashes and find levels that are too hard. When the device is online, they receive:</p>
+  <ul>
+    <li>Game events, such as a level started or finished, moves, stars, time, hints used, and daily puzzle results and streaks.</li>
+    <li>Crash details, such as the error and the state of the app when it stopped.</li>
+    <li>Device and app details, such as the model, system version, app version, language, and an approximate region worked out from the internet address.</li>
+    <li>Random ids that Firebase creates for this installation. They are not your name or your advertising id.</li>
+  </ul>
+  <p>Google processes this data for us, and it is encrypted while it is sent. Google keeps crash data for about 90 days and usage data tied to an installation for up to 14 months. Google explains its handling at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
   <h2>What this version does not collect</h2>
-  <p>We do not collect your name, email address, phone number, contacts, photos, or location.</p>
+  <p>We do not collect your name, email address, phone number, contacts, photos, or precise location.</p>
   <p>We do not show ads, and we do not sell information.</p>
-  <p>We do not include an analytics service, and we do not read an advertising id.</p>
+  <p>We do not read an advertising id or use this data for personalised ads.</p>
 
   <h2>The font</h2>
-  <p>Flow Connect uses the Nunito font. When the device can reach the network, the app may download that font from Google Fonts. The download does not include your progress, settings, or the random id. If the font cannot be downloaded, the app uses the device’s normal font. The Android release build does not request internet access for gameplay.</p>
+  <p>Flow Connect uses the Nunito font. When the device can reach the network, the app may download that font from Google Fonts. The download does not include your progress, settings, or the random id. If the font cannot be downloaded, the app uses the device’s normal font. You can play without an internet connection.</p>
 
   <h2>Children</h2>
-  <p>Children can play Flow Connect. The app does not ask for a child’s name or contact details. We never receive their progress.</p>
+  <p>Children can play Flow Connect. The app does not ask for a child’s name or contact details. The game events and crash details described above are also sent when a child plays.</p>
 
   <h2>Deleting the save</h2>
-  <p>Uninstall Flow Connect, or clear the app’s storage, and the save file is removed from this device. If device backup is on, a copy may remain in your backup and may be restored when you reinstall the app. You can delete backups in your Google Account or device backup settings.</p>
+  <p>Uninstall Flow Connect, or clear the app’s storage, and the save file is removed from this device. If device backup is on, a copy may remain in your backup and may be restored when you reinstall the app. You can delete backups in your Google Account or device backup settings. This does not delete data already sent to Firebase, which Google removes after the times given above.</p>
 
   <h2>Changes</h2>
-  <p>If a later version starts sending information off the device, this page will say what is sent before that version is the one you play.</p>
+  <p>If a later version sends different information off the device, this page will be updated to say what is sent.</p>
 
   <h2>Contact</h2>
   <p>For a question about this policy, email <a href="mailto:alisahi2524@gmail.com">alisahi2524@gmail.com</a>.</p>
